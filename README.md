@@ -10,6 +10,7 @@
 
 - **Practice** all questions of a course with instant feedback and explanations. A Leitner system with five boxes tracks what you already know and asks weak questions first.
 - **Review mistakes** until they stick.
+- **Flag questions** and practise them separately until you feel sure.
 - **Exam simulation** with random questions, optional time limit and pass mark.
 - **Progress** per course and topic, activity over the last 14 days and learning streaks.
 - **Questions with images**, single and multiple choice.
@@ -33,7 +34,7 @@ Downloads are available for Linux **amd64** (Intel/AMD) and **arm64** (e.g. Rasp
 ### Option 1: Debian / Ubuntu
 
 ```bash
-VERSION=0.9.0
+VERSION=0.9.1
 ARCH=$(dpkg --print-architecture)   # amd64 or arm64
 wget https://github.com/bodacoda/prepnest-releases/releases/download/v$VERSION/prepnest_${VERSION}_linux_${ARCH}.tar.gz
 tar xzf prepnest_${VERSION}_linux_${ARCH}.tar.gz
