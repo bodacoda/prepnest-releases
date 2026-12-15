@@ -34,7 +34,7 @@ Downloads are available for Linux **amd64** (Intel/AMD) and **arm64** (e.g. Rasp
 ### Option 1: Debian / Ubuntu
 
 ```bash
-VERSION=0.9.1
+VERSION=0.9.2
 ARCH=$(dpkg --print-architecture)   # amd64 or arm64
 wget https://github.com/bodacoda/prepnest-releases/releases/download/v$VERSION/prepnest_${VERSION}_linux_${ARCH}.tar.gz
 tar xzf prepnest_${VERSION}_linux_${ARCH}.tar.gz
