@@ -34,7 +34,7 @@ Downloads are available for Linux **amd64** (Intel/AMD) and **arm64** (e.g. Rasp
 ### Option 1: Debian / Ubuntu
 
 ```bash
-VERSION=0.9.2
+VERSION=0.9.3
 ARCH=$(dpkg --print-architecture)   # amd64 or arm64
 wget https://github.com/bodacoda/prepnest-releases/releases/download/v$VERSION/prepnest_${VERSION}_linux_${ARCH}.tar.gz
 tar xzf prepnest_${VERSION}_linux_${ARCH}.tar.gz
@@ -70,7 +70,10 @@ docker compose up -d --build
 
 Data is stored in the Docker volume `prepnest-data`.
 
-**Update:** unpack the new release into a folder with the **same name** as before (or start it with `docker compose -p <old-project-name> up -d --build`), copy your `.env` over and run `docker compose up -d --build`.
+**Update:** unpack the new release, copy your `.env` over and run `docker compose up -d --build`.
+
+> [!WARNING]
+> Installed with 0.9.2 or earlier? Run `docker compose ls` first. If your project is not called `prepnest`, add `-p <old-project-name>` to this and every later compose command. Otherwise PrepNest starts with a new, empty volume. Your data is still in the old one.
 
 ## Configuration
 
